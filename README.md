@@ -220,7 +220,7 @@ ABA Analyzer это анализатор всех биграмм языка дл
 
 По словарю [Тексты 0-1 сложность](https://klavogonki.ru/u/#/817942/stats/voc-23329/?fromDate=2025-06-03&toDate=2025-11-24&grouping=day&indicator=speed).
 
-По словарю [Обычный](https://klavogonki.ru/u/#/817942/stats/normal/?fromDate=2025-08-03&toDate=2025-11-24&grouping=day&indicator=speed).
+По словарю [Обычный](https://klavogonki.ru/u/#/817942/stats/normal/).
 
 По словарю [Мини-марафон](https://klavogonki.ru/u/#/817942/stats/voc-6018/?fromDate=2025-06-23&toDate=2025-11-24&grouping=day&indicator=speed).
 
