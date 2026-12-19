@@ -12,6 +12,8 @@ Statica - это удобная раскладка для комфортного
 
 ![Statica20](./img/St20_Shift.png)
 
+![Statica20](./img/angle_mod_shift.png)
+
 ### Statica-orto:
 
 ```
