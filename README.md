@@ -162,15 +162,15 @@ ABA Analyzer это анализатор всех биграмм языка дл
 ![aba1](./img/aba1.png)
 
 - **PRS** – Pinky/Ring Scissors (Half and Full) - Ножницы на мизинцах
-- **FS(bad)** – Full Scissors (only Bad). Good Scissors (Index on buttom row) not included - Полные ножницы
-- **WS(bad)** – Wide Scissors (only Bad) - Полные широкие ножницы
-- **HS(bad)** – Half-Scissors (only Bad). For example `wd`, `dw`, `sc` on Qwerty - Полу-ножницы
+- **FS(bad)** – Full Scissors (only Bad). Полные ножницы. Хорошие ножницы (указательный палец внизу) не включены
+- **WS(bad)** – Wide Scissors (only Bad). Полные широкие ножницы. Например, `тщ`, `тз` в стандартной раскладке
+- **HS(bad)** – Half-Scissors (only Bad). Полу-ножницы. Например, `цв`, `ыч` в стандартной раскладке
 - **SFB(P)** – SFB on Pinkies - ПНОП-ы на мизинцах
 - **SFB** – All SFB (SFB(0u) included)) - ПНОП
 - **SFB(3u)** – For example `br`, `my` on Qwerty - ПНОП-ы расстояние между буквами которых составляет три размера клавиши
-- **LSB(IM)** – LSB on Index/Middle. Qwerty `nk` – not LSB on ANSI keyboard. Qwerty `ve` – LSB on Standart and Angle Mode - Растяжки указательный-средний палец
-- **LSB(IR)** – LSB on Index/ Ring. Qwerty `nl` – not LSB on ANSI keyboard. Qwerty `vw` – LSB on Standart and Angle Mode - Растяжки указательный-безымянный палец
-- **LSB(IP)** – LSBs that require simultaneous stretching of the little finger and index finger. For example `ba`, `ab` on Qwerty - Растяжки указательный-мизинец
+- **LSB(IM)** – LSB on Index/Middle. Растяжки указательный-средний палец. `лт` для йцукен не является растяжкой на стандартной клавиатуре. `му` для йцукен являтся растяжкой на стандартной клавиатуре
+- **LSB(IR)** – LSB on Index/ Ring. Растяжки указательный-безымянный палец. `тщ` для йцукен не являтся растяжкой на стандартной клавиатуре. `мц` для йцукен является растяжкой на стандартной клавиатуре
+- **LSB(IP)** - LSB on Index/Pinky. Растяжки указательный-мизинец. Например, `эт` для йцукен
 - **LSB(P)** - LSB Pinky/Ring + LSB Pinky/Middle. Растяжки мизинец-безымянный и мизинец-средний
 - **R(P-M)** – Rolls Pinky/Middle - Перекаты мизинец-средний палец
 - **R(R→P)** – Roll-out Ring→Pinky - Перекаты с безымянного пальца на мизинец
