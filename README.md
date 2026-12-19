@@ -6,6 +6,8 @@ Statica - это удобная раскладка для комфортного
 
 ![Statica20](./img/St20.png)
 
+![Statica20](./img/angle_mod.png)
+
 ### С шифтом:
 
 ![Statica20](./img/St20_Shift.png)
